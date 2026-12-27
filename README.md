@@ -19,7 +19,7 @@ Using data visualization techniques, this project helps identify transaction pat
 
 ## 📊 Dashboard Preview
 
-![PhonePe Pulse Dashboard](dashboard.png)
+![PhonePe Pulse Dashboard](ss.png)
 
 *Interactive PhonePe Pulse dashboard showcasing transaction and user analytics across India.*
 
